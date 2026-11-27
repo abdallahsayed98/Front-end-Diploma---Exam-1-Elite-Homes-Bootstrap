@@ -1,0 +1,84 @@
+:root {
+    --color-gray-700: #364153;
+    --color-gray-400: #99a1af;
+    --text-sm: .875rem;
+    --color-primary: #8e51ff;
+}
+
+body {
+    font-family: "Exo", sans-serif;
+}
+
+.line-tight {
+    line-height: 1.25;
+}
+
+.line-relaxed {
+    line-height: 1.625;
+}
+
+.hero {
+    background-image: linear-gradient(to right, #4d179acc, #59168bcc), url(../images/hero-bg-img.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 {
+    font-size: 3.75rem;
+}
+
+.hero p {
+    max-width: 42rem;
+}
+
+.hero .heading {
+    font-size: 1.875rem;
+}
+
+.hero form label {
+    color: var(--color-gray-700);
+    font-size: var(--text-sm);
+}
+
+.hero .form-control,
+.hero .form-select {
+    padding: .75rem 1rem;
+}
+
+.hero #location {
+    padding-left: 3rem;
+}
+
+.hero .location-icon {
+    color: var(--color-gray-400);
+}
+
+.hero .form-control::placeholder {
+    --bs-secondary-color: var(--color-gray-400);
+}
+
+.hero .form-control:focus,
+.hero .form-select:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 2px #fff,0 0 0 .25rem var(--color-primary);
+}
+
+.btn-gradient {
+    --bs-btn-padding-x: 2rem;
+    --bs-btn-padding-y: 1rem;
+    --bs-btn-font-size: 1.125rem;
+    --bs-btn-font-weight: 600;
+    --bs-btn-line-height: 1.55556;
+    --bs-btn-color: #fff;
+    background-image: linear-gradient(to right in oklab, #7f22fe 0%, #9810fa 100%);
+    --bs-btn-active-border-color: transparent;
+}
+
+.btn-gradient:hover {
+    box-shadow: 0 10px 15px -3px #0000001a,0 4px 6px -4px #0000001a;
+    background-image: linear-gradient(to right in oklab, #7008e7 0%, #8200db 100%);
+}
+
+.btn-gradient i {
+    margin-right: .75rem;
+}
