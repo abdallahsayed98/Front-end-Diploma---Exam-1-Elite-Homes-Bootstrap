@@ -31,8 +31,17 @@ body {
     --bs-gutter-y: 0.75rem;
 }
 
+.g-4\.5 {
+    --bs-gutter-x: 2rem;
+    --bs-gutter-y: 2rem;
+}
+
 .gap-2\.5 {
     gap: 0.75rem;
+}
+
+.mb-2\.5 {
+    margin-bottom: .75rem;
 }
 
 .line-tight {
@@ -293,6 +302,7 @@ body {
     --bs-border-color: #e9d4ff;
 }
 
+.featured-properties,
 .faq {
     padding-top: 5rem;
     padding-bottom: 5rem;
@@ -315,9 +325,14 @@ body {
     text-transform: uppercase;
 }
 
-.section-heading .title,
-.section-heading h2 {
+.section-heading .title {
     color: #7008e7;
+}
+
+.section-heading h2 span {
+    color: transparent;
+    background-clip: text;
+    font-weight: 900;
 }
 
 .section-heading .title::before,
@@ -330,7 +345,7 @@ body {
 }
 
 .section-heading .title::before {
-    right: -65%;
+    right: -4.75rem;
     background-image: linear-gradient(
         to left in oklab,
         transparent 0%,
@@ -341,7 +356,7 @@ body {
 }
 
 .section-heading .title::after {
-    left: -65%;
+    left: -4.75rem;
     background-image: linear-gradient(
         to right in oklab,
         transparent 0%,
@@ -355,19 +370,131 @@ body {
     color: #4a5565;
 }
 
-.faq .accordion-item {
+.featured-properties {
+    background-color: #fbf9fa;
+}
+
+.featured-properties .card {
+    --bs-border-radius: 1rem;
     box-shadow: 0 10px 15px -3px #0000001a,0 4px 6px -4px #0000001a;
+    color: #4a5565;
+}
+
+.featured-properties .card .price {
+    color: var(--color-primary-2);
+    font-size: 1.875rem;
+}
+
+.featured-properties .card .pft {
+    font-size: var(--text-sm);
+    color: #6a7282;
+}
+
+.featured-properties .card .name {
+    color: #1e2939;
+}
+
+.featured-properties .owner span {
+    font-size: var(--text-sm);
+}
+
+.featured-properties .card .btn {
+    --bs-btn-padding-x: 1rem;
+    --bs-btn-padding-y: .5rem;
+    --bs-btn-font-size: var(--text-sm);
+    --bs-btn-font-weight: 500;
+    --bs-btn-line-height: 1.5;
+    --bs-btn-color: var(--color-primary-2);
+    --bs-btn-bg: #ede9fe;
+    --bs-btn-border-radius: .5rem;
+    --bs-btn-hover-bg: #ddd6ff;
+    --bs-btn-hover-color: var(--color-primary-2);
+}
+
+.featured-properties .card-img-top {
+    height: 16rem;
+    object-fit: cover;
+    object-position: center;
+}
+
+.featured-properties .property-badge {
+    padding: .25rem .75rem;
+    font-size: var(--text-sm);
+    background-color: var(--color-primary-2);
+    top: 1rem;
+    left: 1rem;
+}
+
+.featured-properties .property-badge.new-listing {
+    background-color: #00a63e;
+}
+
+.featured-properties .property-badge.price-drop {
+    background-color: #e17100;
+}
+
+.featured-properties .btn-gradient:hover {
+    --bs-btn-hover-color: #fff;
+}
+
+.featured-properties .photos {
+    padding: .25rem .75rem;
+    font-size: var(--text-sm);
+    background-color: #000000b3;
+    bottom: 1rem;
+    left: 1rem;
+}
+
+.featured-properties .love {
+    padding: .5rem;
+    font-size: var(--text-sm);
+    background-color: #ffffffe6;
+    top: 1rem;
+    right: 1rem;
+}
+
+.featured-properties .love:hover {
+    color: #FB2C36;
+}
+
+.featured-properties .owner img {
+    width: 2rem;
+    height: 2rem;
+}
+
+.featured-properties h2 span {
+    background-image: linear-gradient(
+        to right in oklab,
+        oklch(54.1% 0.281 293.009) 0%,
+        oklch(55.8% 0.288 302.321) 50%,
+        oklch(76.9% 0.188 70.08) 100%
+    );
+}
+
+.faq h2 span {
+    background-image: linear-gradient(
+        to right in oklab,
+        oklch(54.1% 0.281 293.009) 0%,
+        oklch(49.1% 0.27 292.581) 50%,
+        oklch(55.8% 0.288 302.321) 100%
+    );
+}
+
+.faq .accordion-item {
+    box-shadow:
+        0 10px 15px -3px #0000001a,
+        0 4px 6px -4px #0000001a;
 }
 
 .faq .accordion-button {
     --bs-accordion-inner-border-radius: 1rem;
-    --bs-accordion-active-bg: #F9FAFB;
+    --bs-accordion-active-bg: #f9fafb;
     --bs-accordion-color: #101828;
     --bs-accordion-active-color: #101010;
     padding: 1.5rem 2rem;
 }
 
-.faq .accordion-button:focus  {
+.faq .accordion-button:focus {
     box-shadow: none;
 }
 
@@ -380,7 +507,11 @@ body {
 }
 
 .footer {
-    background-image: linear-gradient(to right in oklab, oklch(38% .189 293.745) 0%, oklch(38.1% .176 304.987) 100%);
+    background-image: linear-gradient(
+        to right in oklab,
+        oklch(38% 0.189 293.745) 0%,
+        oklch(38.1% 0.176 304.987) 100%
+    );
 }
 
 .footer hr {
@@ -397,7 +528,7 @@ body {
 }
 
 .footer .link {
-    background-color: #622E9E;
+    background-color: #622e9e;
     width: 2.5rem;
     height: 2.5rem;
     display: flex;
