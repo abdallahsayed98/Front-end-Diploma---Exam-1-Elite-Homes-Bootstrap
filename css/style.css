@@ -378,3 +378,34 @@ body {
 .faq .accordion-body {
     padding: 1.5rem 2rem;
 }
+
+.footer {
+    background-image: linear-gradient(to right in oklab, oklch(38% .189 293.745) 0%, oklch(38.1% .176 304.987) 100%);
+}
+
+.footer hr {
+    opacity: 10%;
+}
+
+.footer .last p {
+    color: #c4b4ff;
+    font-size: var(--text-sm);
+}
+
+.footer .rights {
+    color: #ddd6ff;
+}
+
+.footer .link {
+    background-color: #622E9E;
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer .link:hover {
+    scale: 1.1;
+    background-color: #7f22fe;
+}
