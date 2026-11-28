@@ -1,8 +1,10 @@
 :root {
     --color-gray-700: #364153;
     --color-gray-400: #99a1af;
-    --text-sm: .875rem;
+    --text-sm: 0.875rem;
     --color-primary: #8e51ff;
+    --color-primary-2: #7c3aed;
+    --color-secondary: #1d293d;
 }
 
 body {
@@ -18,7 +20,8 @@ body {
 }
 
 .hero {
-    background-image: linear-gradient(to right, #4d179acc, #59168bcc), url(../images/hero-bg-img.png);
+    background-image:
+        linear-gradient(to right, #4d179acc, #59168bcc), url(../images/hero-bg-img.png);
     background-size: cover;
     background-position: center;
 }
@@ -42,7 +45,7 @@ body {
 
 .hero .form-control,
 .hero .form-select {
-    padding: .75rem 1rem;
+    padding: 0.75rem 1rem;
 }
 
 .hero #location {
@@ -60,7 +63,9 @@ body {
 .hero .form-control:focus,
 .hero .form-select:focus {
     border-color: var(--color-primary);
-    box-shadow: 0 0 0 2px #fff,0 0 0 .25rem var(--color-primary);
+    box-shadow:
+        0 0 0 2px #fff,
+        0 0 0 0.25rem var(--color-primary);
 }
 
 .btn-gradient {
@@ -75,10 +80,92 @@ body {
 }
 
 .btn-gradient:hover {
-    box-shadow: 0 10px 15px -3px #0000001a,0 4px 6px -4px #0000001a;
+    box-shadow:
+        0 10px 15px -3px #0000001a,
+        0 4px 6px -4px #0000001a;
     background-image: linear-gradient(to right in oklab, #7008e7 0%, #8200db 100%);
 }
 
 .btn-gradient i {
-    margin-right: .75rem;
+    margin-right: 0.75rem;
+}
+
+.navbar {
+    min-height: 5rem;
+}
+
+.navbar-brand {
+    color: var(--color-secondary);
+}
+
+.navbar-nav {
+    --bs-navbar-active-color: var(--color-primary-2);
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.navbar-toggler:hover {
+    color: var(--color-primary-2);
+}
+
+.navbar-toggler[aria-expanded="false"] .icon-close,
+.navbar-toggler[aria-expanded="true"] .icon-open {
+    display: none;
+}
+
+.navbar-toggler-icon {
+    width: 1.5rem;
+    height: 1.5rem;
+    color: #314158;
+}
+
+.nav-link {
+    color: #314158;
+}
+
+.nav-link.active {
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    --bs-nav-link-hover-color: var(--color-primary-2);
+    background-color: #f5f3ff;
+}
+
+.dropdown-toggle::after {
+    display: none;
+}
+
+
+.sub-menu {
+    background-color: #fbf9fa;
+}
+
+.sub-menu h3 {
+    font-size: .875rem;
+    margin-bottom: .75rem;
+}
+
+.sub-cards {
+    gap: .75rem;
+}
+
+.sub-img {
+    width: 3rem;
+    height: 3rem;
+}
+
+.sub-info{
+    font-size: .75rem;
+}
+
+.sub-info h4 {
+    font-size: inherit;
+    color: #101828;
+}
+
+.sub-info p {
+    color: #6a7282;
 }

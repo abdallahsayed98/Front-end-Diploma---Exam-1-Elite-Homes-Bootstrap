@@ -10,6 +10,115 @@
         <title>Document</title>
     </head>
     <body>
+        <header>
+            <nav class="navbar navbar-expand-lg bg-white position-fixed start-0 top-0 end-0">
+                <div class="container">
+                    <a class="navbar-brand fw-bold fs-4" href="#">EliteHomes</a>
+                    <button
+                        class="navbar-toggler border-0"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent"
+                        aria-controls="navbarSupportedContent"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation"
+                    >
+                        <i class="fa-solid fa-bars icon-open"></i>
+                        <i class="fa-solid fa-xmark icon-close"></i>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Home</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a
+                                    class="nav-link dropdown-toggle d-flex justify-content-between justify-content-lg-start align-items-center"
+                                    href="#"
+                                    role="button"
+                                    data-bs-toggle="dropdown"
+                                    aria-expanded="false"
+                                >
+                                    Properties
+                                    <i class="fa-solid fa-angle-down fa-sm"></i>
+                                </a>
+                                <ul class="dropdown-menu bg-whit border-0 rounded-0">
+                                    <div class="sub-menu rounded-2 p-3 mb-3">
+                                        <h3 class="fw-bold">Featured Properties</h3>
+                                        <div class="d-flex flex-lg-column sub-cards">
+                                            <div class="bg-white d-flex align-items-center rounded-2 p-2">
+                                                <div class="rounded-3 sub-img overflow-hidden">
+                                                    <img
+                                                        class="img-fluid rounded-2 h-100"
+                                                        src="images/luxury-villa.jpeg"
+                                                        alt="luxury-villa"
+                                                    />
+                                                </div>
+                                                <div class="ms-2 sub-info">
+                                                    <h4 class="mb-0">Luxury Villa</h4>
+                                                    <p class="mb-0">$2.5M • 5 beds • 4 baths</p>
+                                                </div>
+                                            </div>
+                                            <div class="bg-white d-flex align-items-center rounded-2 p-2">
+                                                <div class="rounded-3 sub-img overflow-hidden">
+                                                    <img
+                                                        class="img-fluid rounded-2 h-100"
+                                                        src="images/modern-apartment.jpeg"
+                                                        alt="modern-apartment"
+                                                    />
+                                                </div>
+                                                <div class="ms-2 sub-info">
+                                                    <h4 class="mb-0">Modern Apartment</h4>
+                                                    <p class="mb-0">$850K • 2 beds • 2 baths</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="sub-menu rounded-2 p-3">
+                                        <h3 class="fw-bold">Property Types</h3>
+                                        <div class="row">
+                                            <div class="col-6 col-lg-12">
+                                                <i class="fa-solid fa-house"></i>
+                                                Single Family Homes
+                                            </div>
+                                            <div class="col-6 col-lg-12">
+                                                <i class="fa-solid fa-building"></i>
+                                                Apartments
+                                            </div>
+                                            <div class="col-6 col-lg-12">
+                                                <i class="fa-solid fa-warehouse"></i>
+                                                Condominiums
+                                            </div>
+                                            <div class="col-6 col-lg-12">
+                                                <i class="fa-solid fa-store"></i>
+                                                Commercial
+                                            </div>
+                                            <div class="col-6 col-lg-12">
+                                                <i class="fa-solid fa-tree"></i>
+                                                Land & Lots
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="row"></div>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#"> Services</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Testimonials</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">FAQ</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
         <section id="hero" class="hero min-vh-100">
             <div class="container min-vh-100">
                 <div class="row justify-content-center align-items-center min-vh-100">
@@ -29,11 +138,13 @@
                                                 >Location</label
                                             >
                                             <div class="position-relative">
-                                                <i class="location-icon fa-solid fa-location-dot position-absolute start-0 top-50 translate-middle-y z-1 ps-3"></i>
-												<input
+                                                <i
+                                                    class="location-icon fa-solid fa-location-dot position-absolute start-0 top-50 translate-middle-y ps-3"
+                                                ></i>
+                                                <input
                                                     type="text"
                                                     id="location"
-                                                    class="form-control z-3 text-black"
+                                                    class="form-control text-black"
                                                     placeholder="Enter city, neighborhood, or ZIP code"
                                                 />
                                             </div>
