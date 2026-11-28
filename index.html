@@ -11,7 +11,7 @@
     </head>
     <body>
         <header>
-            <nav class="navbar navbar-expand-lg bg-white position-fixed start-0 top-0 end-0">
+            <nav class="navbar navbar-expand-lg bg-white fixed-top">
                 <div class="container">
                     <a class="navbar-brand fw-bold fs-4" href="#">EliteHomes</a>
                     <button
@@ -42,65 +42,160 @@
                                     Properties
                                     <i class="fa-solid fa-angle-down fa-sm"></i>
                                 </a>
-                                <ul class="dropdown-menu bg-whit border-0 rounded-0">
-                                    <div class="sub-menu rounded-2 p-3 mb-3">
-                                        <h3 class="fw-bold">Featured Properties</h3>
-                                        <div class="d-flex flex-lg-column sub-cards">
-                                            <div class="bg-white d-flex align-items-center rounded-2 p-2">
-                                                <div class="rounded-3 sub-img overflow-hidden">
-                                                    <img
-                                                        class="img-fluid rounded-2 h-100"
-                                                        src="images/luxury-villa.jpeg"
-                                                        alt="luxury-villa"
-                                                    />
+                                <div class="dropdown-menu bg-white border-0 rounded-0">
+                                    <div class="d-flex flex-column flex-lg-row">
+                                        <div class="sub-menu rounded-2 p-3 mb-3">
+                                            <h3 class="fw-bold">Featured Properties</h3>
+                                            <div class="d-flex flex-lg-column sub-cards">
+                                                <div
+                                                    class="bg-white d-flex align-items-center rounded-2 p-2"
+                                                >
+                                                    <div class="rounded-3 sub-img overflow-hidden">
+                                                        <img
+                                                            class="img-fluid rounded-2 h-100"
+                                                            src="images/luxury-villa.jpeg"
+                                                            alt="luxury-villa"
+                                                        />
+                                                    </div>
+                                                    <div class="ms-2 sub-info">
+                                                        <h4 class="mb-0">Luxury Villa</h4>
+                                                        <p class="mb-0">$2.5M • 5 beds • 4 baths</p>
+                                                    </div>
                                                 </div>
-                                                <div class="ms-2 sub-info">
-                                                    <h4 class="mb-0">Luxury Villa</h4>
-                                                    <p class="mb-0">$2.5M • 5 beds • 4 baths</p>
+                                                <div
+                                                    class="bg-white d-flex align-items-center rounded-2 p-2"
+                                                >
+                                                    <div class="rounded-3 sub-img overflow-hidden">
+                                                        <img
+                                                            class="img-fluid rounded-2 h-100"
+                                                            src="images/modern-apartment.jpeg"
+                                                            alt="modern-apartment"
+                                                        />
+                                                    </div>
+                                                    <div class="ms-2 sub-info">
+                                                        <h4 class="mb-0">Modern Apartment</h4>
+                                                        <p class="mb-0">$850K • 2 beds • 2 baths</p>
+                                                    </div>
                                                 </div>
                                             </div>
-                                            <div class="bg-white d-flex align-items-center rounded-2 p-2">
-                                                <div class="rounded-3 sub-img overflow-hidden">
-                                                    <img
-                                                        class="img-fluid rounded-2 h-100"
-                                                        src="images/modern-apartment.jpeg"
-                                                        alt="modern-apartment"
-                                                    />
+                                        </div>
+                                        <div class="sub-menu rounded-2 p-3 mb-3">
+                                            <h3>Property Types</h3>
+                                            <div class="row">
+                                                <div class="col-6 col-lg-12">
+                                                    <div class="type">
+                                                        <i class="fa-solid fa-house"></i>
+                                                        <span>Single Family Homes</span>
+                                                    </div>
                                                 </div>
-                                                <div class="ms-2 sub-info">
-                                                    <h4 class="mb-0">Modern Apartment</h4>
-                                                    <p class="mb-0">$850K • 2 beds • 2 baths</p>
+                                                <div class="col-6 col-lg-12">
+                                                    <div class="type">
+                                                        <i class="fa-solid fa-building"></i>
+                                                        <span>Apartments</span>
+                                                    </div>
+                                                </div>
+                                                <div class="col-6 col-lg-12">
+                                                    <div class="type">
+                                                        <i class="fa-solid fa-warehouse"></i>
+                                                        <span>Condominiums</span>
+                                                    </div>
+                                                </div>
+                                                <div class="col-6 col-lg-12">
+                                                    <div class="type">
+                                                        <i class="fa-solid fa-store"></i>
+                                                        <span>Commercial </span>
+                                                    </div>
+                                                </div>
+                                                <div class="col-6 col-lg-12">
+                                                    <div class="type">
+                                                        <i class="fa-solid fa-tree"></i>
+                                                        <span>Land & Lots</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="sub-menu rounded-2 p-3 mb-3">
+                                            <h3 class="fw-bold">Popular Locations</h3>
+                                            <div class="d-flex flex-row flex-lg-column gap-2.5">
+                                                <div class="city city-1 p-2.5 p-lg-3">
+                                                    <span class="name fw-bold">New York</span>
+                                                    <span class="count">2,145 Properties</span>
+                                                </div>
+                                                <div class="city city-2 p-2.5 p-lg-3">
+                                                    <span class="name fw-bold">Los Angeles</span>
+                                                    <span class="count">1,873 Properties</span>
+                                                </div>
+                                                <div class="city city-3 p-2.5 p-lg-3">
+                                                    <span class="name fw-bold">Miami</span>
+                                                    <span class="count">1,526 Properties</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="sub-menu rounded-2 p-3">
+                                            <h3 class="fw-bold">Resources</h3>
+                                            <div class="row g-2.5">
+                                                <div
+                                                    class="resource resource-1 col-6 col-lg-12"
+                                                >
+                                                    <div class="border rounded-2 p-2.5">
+                                                        <div class="d-flex align-items-center mb-2">
+                                                            <div
+                                                                class="icon rounded-circle text-center"
+                                                            >
+                                                                <i class="fa-brands fa-leanpub"></i>
+                                                            </div>
+                                                            <h4 class="ms-2 mb-0">Buying Guide</h4>
+                                                        </div>
+                                                        <p class="mb-0">
+                                                            Essential tips and strategies for
+                                                            first-time homebuyers
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                                <div
+                                                    class="resource resource-2 col-6 col-lg-12"
+                                                >
+                                                    <div class="border rounded-2 p-2.5">
+                                                        <div class="d-flex align-items-center mb-2">
+                                                            <div
+                                                                class="icon rounded-circle text-center"
+                                                            >
+                                                                <i class="fa-solid fa-chart-line"></i>
+                                                            </div>
+                                                            <h4 class="ms-2 mb-0">
+                                                                Investment Tips
+                                                            </h4>
+                                                        </div>
+                                                        <p class="mb-0">
+                                                            Smart strategies for property investment
+                                                            success
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                                <div
+                                                    class="resource resource-3 col-6 col-lg-12"
+                                                >
+                                                    <div class="border rounded-2 p-2.5">
+                                                        <div class="d-flex align-items-center mb-2">
+                                                            <div
+                                                                class="icon rounded-circle text-center"
+                                                            >
+                                                                <i class="fa-solid fa-file-lines"></i>
+                                                            </div>
+                                                            <h4 class="ms-2 mb-0">
+                                                                Market Reports
+                                                            </h4>
+                                                        </div>
+                                                        <p class="mb-0">
+                                                            In-depth analysis of real estate market
+                                                            trends
+                                                        </p>
+                                                    </div>
                                                 </div>
                                             </div>
                                         </div>
                                     </div>
-                                    <div class="sub-menu rounded-2 p-3">
-                                        <h3 class="fw-bold">Property Types</h3>
-                                        <div class="row">
-                                            <div class="col-6 col-lg-12">
-                                                <i class="fa-solid fa-house"></i>
-                                                Single Family Homes
-                                            </div>
-                                            <div class="col-6 col-lg-12">
-                                                <i class="fa-solid fa-building"></i>
-                                                Apartments
-                                            </div>
-                                            <div class="col-6 col-lg-12">
-                                                <i class="fa-solid fa-warehouse"></i>
-                                                Condominiums
-                                            </div>
-                                            <div class="col-6 col-lg-12">
-                                                <i class="fa-solid fa-store"></i>
-                                                Commercial
-                                            </div>
-                                            <div class="col-6 col-lg-12">
-                                                <i class="fa-solid fa-tree"></i>
-                                                Land & Lots
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="row"></div>
-                                </ul>
+                                </div>
                             </li>
                             <li class="nav-item">
                                 <a class="nav-link" href="#"> Services</a>
