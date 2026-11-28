@@ -44,6 +44,10 @@ body {
     margin-bottom: .75rem;
 }
 
+.mb-4\.5 {
+    margin-bottom: 2rem;
+}
+
 .line-tight {
     line-height: 1.25;
 }
@@ -303,6 +307,7 @@ body {
 }
 
 .featured-properties,
+.services-tabs,
 .faq {
     padding-top: 5rem;
     padding-bottom: 5rem;
@@ -462,13 +467,102 @@ body {
     height: 2rem;
 }
 
-.featured-properties h2 span {
+.featured-properties h2 span,
+.services-tabs h2 span {
     background-image: linear-gradient(
         to right in oklab,
         oklch(54.1% 0.281 293.009) 0%,
         oklch(55.8% 0.288 302.321) 50%,
         oklch(76.9% 0.188 70.08) 100%
     );
+}
+
+.services-tabs .nav-tabs .nav-link {
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    border-width: 0 0 2px 0;
+    font-weight: 600;
+}
+
+.services-tabs .nav-tabs .nav-link.active {
+    --bs-nav-tabs-link-active-border-color: transparent transparent var(--color-primary-2) transparent;
+    color: #7f22fe;
+    background-color: #f5f3ff;
+    border-radius: 0;
+}
+
+.services-tabs .service-img {
+    height: 24rem;
+}
+
+.services-tabs .service-badge {
+    box-shadow: 0 10px 15px -3px #0000001a,0 4px 6px -4px #0000001a;
+    bottom: -1.5rem;
+    left: -1.5rem;
+}
+
+.services-tabs .service-badge.badge-right {
+    left: auto;
+    right: -1.5rem;
+}
+
+.services-tabs .service-badge .head {
+    color: var(--tab-color);
+}
+
+.services-tabs .tab-pane p {
+    color: #4a5565;
+    font-size: 1.125rem;
+}
+
+.services-tabs {
+    color: #101828;
+}
+
+/* tab colors: buying uses the defaults */
+.services-tabs .tab-pane {
+    --tab-color: #7f22fe;
+    --tab-color-hover: #7008e7;
+    --tab-color-light: #ede9fe;
+}
+
+.services-tabs #selling {
+    --tab-color: #00a63e;
+    --tab-color-hover: #008236;
+    --tab-color-light: #dcfce7;
+}
+
+.services-tabs #renting {
+    --tab-color: #9810fa;
+    --tab-color-hover: #8200db;
+    --tab-color-light: #f3e8ff;
+}
+
+.services-tabs #investing {
+    --tab-color: #d08700;
+    --tab-color-hover: #a65f00;
+    --tab-color-light: #fef9c2;
+}
+
+.services-tabs #commercial {
+    --tab-color: #4f39f6;
+    --tab-color-hover: #432dd7;
+    --tab-color-light: #e0e7ff;
+}
+
+.services-tabs .icon {
+    background-color: var(--tab-color-light);
+    color: var(--tab-color);
+}
+
+.services-tabs .btn-gradient {
+    background-image: none;
+    background-color: var(--tab-color);
+}
+
+.services-tabs .btn-gradient:hover {
+    color: #fff;
+    background-color: var(--tab-color-hover);
 }
 
 .faq h2 span {
