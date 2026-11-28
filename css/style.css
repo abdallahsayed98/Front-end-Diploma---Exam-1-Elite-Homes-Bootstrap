@@ -18,13 +18,17 @@ body {
     font-family: "Exo", sans-serif;
 }
 
+.bg-gray {
+    background-color: #fbf9fa;
+}
+
 .p-2\.5 {
     padding: 0.75rem;
 }
 
 .g-2\.5 {
-    --bs-gutter-x: .75rem;
-    --bs-gutter-y: .75rem;
+    --bs-gutter-x: 0.75rem;
+    --bs-gutter-y: 0.75rem;
 }
 
 .gap-2\.5 {
@@ -287,4 +291,90 @@ body {
 
 .resource-3:hover {
     --bs-border-color: #e9d4ff;
+}
+
+.faq {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+.section-heading {
+    margin-bottom: 4rem;
+}
+
+.section-heading .title {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+    background-image: linear-gradient(
+        to right in oklab,
+        oklch(96.9% 0.016 293.756) 0%,
+        oklch(97.7% 0.014 308.299) 100%
+    );
+    --bs-border-color: #ddd6ff;
+    font-size: var(--text-xs);
+    text-transform: uppercase;
+}
+
+.section-heading .title,
+.section-heading h2 {
+    color: #7008e7;
+}
+
+.section-heading .title::before,
+.section-heading .title::after {
+    content: "";
+    height: 2px;
+    width: 4rem;
+    top: 50%;
+    position: absolute;
+}
+
+.section-heading .title::before {
+    right: -65%;
+    background-image: linear-gradient(
+        to left in oklab,
+        transparent 0%,
+        oklch(62.7% 0.265 303.9) 50%,
+        oklch(54.1% 0.281 293.009) 100%
+    );
+    translate: 0 calc(50% - 2px);
+}
+
+.section-heading .title::after {
+    left: -65%;
+    background-image: linear-gradient(
+        to right in oklab,
+        transparent 0%,
+        oklch(60.6% 0.25 292.717) 50%,
+        oklch(54.1% 0.281 293.009) 100%
+    );
+    translate: 0 calc(50% - 2px);
+}
+
+.section-heading p {
+    color: #4a5565;
+}
+
+.faq .accordion-item {
+    box-shadow: 0 10px 15px -3px #0000001a,0 4px 6px -4px #0000001a;
+}
+
+.faq .accordion-button {
+    --bs-accordion-inner-border-radius: 1rem;
+    --bs-accordion-active-bg: #F9FAFB;
+    --bs-accordion-color: #101828;
+    --bs-accordion-active-color: #101010;
+    padding: 1.5rem 2rem;
+}
+
+.faq .accordion-button:focus  {
+    box-shadow: none;
+}
+
+.faq .accordion-button::after {
+    margin-right: 2rem;
+}
+
+.faq .accordion-body {
+    padding: 1.5rem 2rem;
 }
