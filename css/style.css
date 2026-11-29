@@ -9,9 +9,19 @@
     --main-gradient: linear-gradient(to right, #4d179acc, #59168bcc);
     --secondary-gradient: linear-gradient(
         to right in oklab,
-        color-mix(in oklab, oklch(38% 0.189 293.745) 60%, transparent) 0%,
-        color-mix(in oklab, oklch(38.1% 0.176 304.987) 60%, transparent) 100%
+        #4d179a99 0%,
+        #59168b99 100%
     );
+    --color-light: #fbf9fa;
+    --color-gray-900: #101828;
+    --color-gray-600: #4a5565;
+    --color-gray-500: #6a7282;
+    --color-violet-100: #ede9fe;
+    --color-violet-200: #ddd6ff;
+    --color-violet-600: #7f22fe;
+    --color-purple-600: #9810fa;
+    --shadow-lg: 0 10px 15px -3px #0000001a, 0 4px 6px -4px #0000001a;
+    --dark-gradient: linear-gradient(to right in oklab, #4d179a 0%, #59168b 100%);
 }
 
 body {
@@ -19,7 +29,7 @@ body {
 }
 
 .bg-gray {
-    background-color: #fbf9fa;
+    background-color: var(--color-light);
 }
 
 .p-2\.5 {
@@ -121,14 +131,12 @@ body {
     --bs-btn-font-weight: 600;
     --bs-btn-line-height: 1.55556;
     --bs-btn-color: #fff;
-    background-image: linear-gradient(to right in oklab, #7f22fe 0%, #9810fa 100%);
+    background-image: linear-gradient(to right in oklab, var(--color-violet-600) 0%, var(--color-purple-600) 100%);
     --bs-btn-active-border-color: transparent;
 }
 
 .btn-gradient:hover {
-    box-shadow:
-        0 10px 15px -3px #0000001a,
-        0 4px 6px -4px #0000001a;
+    box-shadow: var(--shadow-lg);
     background-image: linear-gradient(to right in oklab, #7008e7 0%, #8200db 100%);
 }
 
@@ -203,7 +211,7 @@ body {
 }
 
 .sub-menu {
-    background-color: #fbf9fa;
+    background-color: var(--color-light);
     flex: 1 1 0;
 }
 
@@ -228,11 +236,11 @@ body {
 
 .sub-info h4 {
     font-size: inherit;
-    color: #101828;
+    color: var(--color-gray-900);
 }
 
 .sub-info p {
-    color: #6a7282;
+    color: var(--color-gray-500);
 }
 
 .type {
@@ -240,12 +248,12 @@ body {
 }
 
 .type i {
-    color: #99a1af;
+    color: var(--color-gray-400);
     margin-right: 0.75rem;
 }
 
 .type span {
-    color: #4a5565;
+    color: var(--color-gray-600);
 }
 
 .city {
@@ -264,7 +272,7 @@ body {
 }
 
 .city .count {
-    color: #ddd6ff;
+    color: var(--color-violet-200);
     font-size: var(--text-xs);
 }
 
@@ -298,12 +306,12 @@ body {
 }
 
 .resource-1 .icon {
-    background-color: #ede9fe;
-    color: #7f22fe;
+    background-color: var(--color-violet-100);
+    color: var(--color-violet-600);
 }
 
 .resource-1:hover {
-    --bs-border-color: #ddd6ff;
+    --bs-border-color: var(--color-violet-200);
 }
 
 .resource-2 .icon {
@@ -317,7 +325,7 @@ body {
 
 .resource-3 .icon {
     background-color: #f3e8ff;
-    color: #9810fa;
+    color: var(--color-purple-600);
 }
 
 .resource-3:hover {
@@ -342,10 +350,10 @@ body {
     padding-right: 1.25rem;
     background-image: linear-gradient(
         to right in oklab,
-        oklch(96.9% 0.016 293.756) 0%,
-        oklch(97.7% 0.014 308.299) 100%
+        #f5f3ff 0%,
+        #faf5ff 100%
     );
-    --bs-border-color: #ddd6ff;
+    --bs-border-color: var(--color-violet-200);
     font-size: var(--text-xs);
     text-transform: uppercase;
 }
@@ -375,8 +383,8 @@ body {
     background-image: linear-gradient(
         to left in oklab,
         transparent 0%,
-        oklch(62.7% 0.265 303.9) 50%,
-        oklch(54.1% 0.281 293.009) 100%
+        #ad46ff 50%,
+        var(--color-violet-600) 100%
     );
     translate: 0 calc(50% - 2px);
 }
@@ -386,26 +394,24 @@ body {
     background-image: linear-gradient(
         to right in oklab,
         transparent 0%,
-        oklch(60.6% 0.25 292.717) 50%,
-        oklch(54.1% 0.281 293.009) 100%
+        #8e51ff 50%,
+        var(--color-violet-600) 100%
     );
     translate: 0 calc(50% - 2px);
 }
 
 .section-heading p {
-    color: #4a5565;
+    color: var(--color-gray-600);
 }
 
 .featured-properties {
-    background-color: #fbf9fa;
+    background-color: var(--color-light);
 }
 
 .featured-properties .card {
     --bs-border-radius: 1rem;
-    box-shadow:
-        0 10px 15px -3px #0000001a,
-        0 4px 6px -4px #0000001a;
-    color: #4a5565;
+    box-shadow: var(--shadow-lg);
+    color: var(--color-gray-600);
 }
 
 .featured-properties .card .price {
@@ -415,7 +421,7 @@ body {
 
 .featured-properties .card .pft {
     font-size: var(--text-sm);
-    color: #6a7282;
+    color: var(--color-gray-500);
 }
 
 .featured-properties .card .name {
@@ -433,9 +439,9 @@ body {
     --bs-btn-font-weight: 500;
     --bs-btn-line-height: 1.5;
     --bs-btn-color: var(--color-primary-2);
-    --bs-btn-bg: #ede9fe;
+    --bs-btn-bg: var(--color-violet-100);
     --bs-btn-border-radius: 0.5rem;
-    --bs-btn-hover-bg: #ddd6ff;
+    --bs-btn-hover-bg: var(--color-violet-200);
     --bs-btn-hover-color: var(--color-primary-2);
 }
 
@@ -500,9 +506,9 @@ body {
 .contact-section h2 span {
     background-image: linear-gradient(
         to right in oklab,
-        oklch(54.1% 0.281 293.009) 0%,
-        oklch(55.8% 0.288 302.321) 50%,
-        oklch(76.9% 0.188 70.08) 100%
+        var(--color-violet-600) 0%,
+        var(--color-purple-600) 50%,
+        #fe9a00 100%
     );
 }
 
@@ -516,7 +522,7 @@ body {
 .services-tabs .nav-tabs .nav-link.active {
     --bs-nav-tabs-link-active-border-color: transparent transparent var(--color-primary-2)
         transparent;
-    color: #7f22fe;
+    color: var(--color-violet-600);
     background-color: #f5f3ff;
     border-radius: 0;
 }
@@ -526,9 +532,7 @@ body {
 }
 
 .services-tabs .service-badge {
-    box-shadow:
-        0 10px 15px -3px #0000001a,
-        0 4px 6px -4px #0000001a;
+    box-shadow: var(--shadow-lg);
     bottom: -1.5rem;
     left: -1.5rem;
 }
@@ -543,19 +547,19 @@ body {
 }
 
 .services-tabs .tab-pane p {
-    color: #4a5565;
+    color: var(--color-gray-600);
     font-size: 1.125rem;
 }
 
 .services-tabs {
-    color: #101828;
+    color: var(--color-gray-900);
 }
 
 /* tab colors: buying uses the defaults */
 .services-tabs .tab-pane {
-    --tab-color: #7f22fe;
+    --tab-color: var(--color-violet-600);
     --tab-color-hover: #7008e7;
-    --tab-color-light: #ede9fe;
+    --tab-color-light: var(--color-violet-100);
 }
 
 .services-tabs #selling {
@@ -565,7 +569,7 @@ body {
 }
 
 .services-tabs #renting {
-    --tab-color: #9810fa;
+    --tab-color: var(--color-purple-600);
     --tab-color-hover: #8200db;
     --tab-color-light: #f3e8ff;
 }
@@ -598,15 +602,11 @@ body {
 }
 
 .testimonials {
-    background-image: linear-gradient(
-        to right in oklab,
-        oklch(38% 0.189 293.745) 0%,
-        oklch(38.1% 0.176 304.987) 100%
-    );
+    background-image: var(--dark-gradient);
 }
 
 .testimonials .section-heading p {
-    color: #ddd6ff;
+    color: var(--color-violet-200);
 }
 
 .testimonials .section-heading .title::before {
@@ -618,12 +618,12 @@ body {
 }
 
 .testimonials blockquote {
-    color: #364153;
+    color: var(--color-gray-700);
     font-size: 1.25rem;
 }
 
 .testimonials h4 {
-    color: #101828;
+    color: var(--color-gray-900);
     font-size: 1.125rem;
 }
 
@@ -633,11 +633,11 @@ body {
 }
 
 .testimonials .carousel-item .role {
-    color: #4a5565;
+    color: var(--color-gray-600);
 }
 
 .testimonials .carousel-item .info {
-    color: #6a7282;
+    color: var(--color-gray-500);
     font-size: var(--text-sm);
 }
 
@@ -685,22 +685,20 @@ body {
 .faq h2 span {
     background-image: linear-gradient(
         to right in oklab,
-        oklch(54.1% 0.281 293.009) 0%,
-        oklch(49.1% 0.27 292.581) 50%,
-        oklch(55.8% 0.288 302.321) 100%
+        var(--color-violet-600) 0%,
+        #7008e7 50%,
+        var(--color-purple-600) 100%
     );
 }
 
 .faq .accordion-item {
-    box-shadow:
-        0 10px 15px -3px #0000001a,
-        0 4px 6px -4px #0000001a;
+    box-shadow: var(--shadow-lg);
 }
 
 .faq .accordion-button {
     --bs-accordion-inner-border-radius: 1rem;
     --bs-accordion-active-bg: #f9fafb;
-    --bs-accordion-color: #101828;
+    --bs-accordion-color: var(--color-gray-900);
     --bs-accordion-active-color: #101010;
     padding: 1.5rem 2rem;
 }
@@ -736,11 +734,11 @@ body {
 }
 
 .contact-section .contact.phone a {
-    color: #7f22fe;
+    color: var(--color-violet-600);
 }
 
 .contact-section .contact.email a {
-    color: #9810fa;
+    color: var(--color-purple-600);
 }
 
 .contact-section .contact.address p:last-child {
@@ -760,7 +758,7 @@ body {
 }
 
 .contact-section .contact.phone .icon {
-    background-image: linear-gradient(to bottom right in oklab, oklch(60.6% .25 292.717) 0%, oklch(54.1% .281 293.009) 100%);
+    background-image: linear-gradient(to bottom right in oklab, #8e51ff 0%, var(--color-violet-600) 100%);
 }
 
 .contact-section .contact.email:hover {
@@ -768,7 +766,7 @@ body {
 }
 
 .contact-section .contact.email .icon {
-    background-image: linear-gradient(to bottom right in oklab, oklch(62.7% .265 303.9) 0%, oklch(55.8% .288 302.321) 100%);
+    background-image: linear-gradient(to bottom right in oklab, #ad46ff 0%, var(--color-purple-600) 100%);
 }
 
 .contact-section .contact.address:hover {
@@ -776,7 +774,7 @@ body {
 }
 
 .contact-section .contact.address .icon {
-    background-image: linear-gradient(to bottom right in oklab, oklch(66.7% .295 322.15) 0%, oklch(76.9% .188 70.08) 100%);
+    background-image: linear-gradient(to bottom right in oklab, #e12afb 0%, #fe9a00 100%);
 }
 
 .contact-section .contact.chat:hover {
@@ -784,11 +782,11 @@ body {
 }
 
 .contact-section .contact.chat .icon {
-    background-image: linear-gradient(to bottom right in oklab, oklch(58.5% .233 277.117) 0%, oklch(51.1% .262 276.966) 100%);
+    background-image: linear-gradient(to bottom right in oklab, #615fff 0%, #4f39f6 100%);
 }
 
 .contact-section .contact-info {
-    background-image: linear-gradient(to bottom right in oklab, oklch(98.5% .002 247.839) 0%, oklch(96.7% .003 264.542) 100%);
+    background-image: linear-gradient(to bottom right in oklab, #f9fafb 0%, #f3f4f6 100%);
 }
 
 .contact-section .contact-info .icon {
@@ -805,11 +803,11 @@ body {
 }
 
 .contact-section .contact-info .address .icon {
-    color: #7f22fe;
+    color: var(--color-violet-600);
 }
 
 .contact-section .contact-info .phone .icon {
-    color: #9810fa;
+    color: var(--color-purple-600);
 }
 
 .contact-section .contact-info .email .icon {
@@ -821,7 +819,7 @@ body {
 }
 
 .contact-section .social {
-    background-image: linear-gradient(to bottom right in oklab, oklch(54.1% .281 293.009) 0%, oklch(55.8% .288 302.321) 100%);
+    background-image: linear-gradient(to bottom right in oklab, var(--color-violet-600) 0%, var(--color-purple-600) 100%);
 }
 
 .contact-section .social h3 {
@@ -829,7 +827,7 @@ body {
 }
 
 .contact-section .social p {
-    color: #ede9fe;
+    color: var(--color-violet-100);
     font-size: var(--text-sm);
 }
 
@@ -856,12 +854,12 @@ body {
 .contact-section .contact-form .form-label {
     font-weight: 700;
     font-size: var(--text-sm);
-    color: #364153;
+    color: var(--color-gray-700);
 }
 
 .contact-section .contact-form .form-control,
 .contact-section .contact-form .form-select {
-    --bs-body-bg: #fbf9fa;
+    --bs-body-bg: var(--color-light);
     border-radius: .75rem;
     padding: .75rem 1rem;
 }
@@ -875,7 +873,7 @@ body {
 }
 
 .contact-section .contact-form .form-check-input:checked {
-    background-color: #7f22fe;
+    background-color: var(--color-violet-600);
 }
 
 .contact-section .contact-form .form-check .form-check-input {
@@ -900,7 +898,7 @@ body {
 
 .contact-section .contact-form .respect {
     font-size: var(--text-sm);
-    color: #6a7282;
+    color: var(--color-gray-500);
 }
 
 .contact-section .big-circle {
@@ -911,7 +909,7 @@ body {
 .contact-section .big-circle.top {
     top: -10rem;
     right: -10rem;
-    background-color: #ede9fe;
+    background-color: var(--color-violet-100);
 }
 
 .contact-section .big-circle.bottom {
@@ -925,7 +923,7 @@ body {
     right: 5rem;
     width: 8rem;
     height: 8rem;
-    --bs-border-color: #ddd6ff;
+    --bs-border-color: var(--color-violet-200);
 }
 
 .contact-section .small-circle.bottom {
@@ -939,11 +937,7 @@ body {
 
 
 .footer {
-    background-image: linear-gradient(
-        to right in oklab,
-        oklch(38% 0.189 293.745) 0%,
-        oklch(38.1% 0.176 304.987) 100%
-    );
+    background-image: var(--dark-gradient);
 }
 
 .footer hr {
@@ -956,7 +950,7 @@ body {
 }
 
 .footer .rights {
-    color: #ddd6ff;
+    color: var(--color-violet-200);
 }
 
 .footer .link {
@@ -970,5 +964,5 @@ body {
 
 .footer .link:hover {
     scale: 1.1;
-    background-color: #7f22fe;
+    background-color: var(--color-violet-600);
 }

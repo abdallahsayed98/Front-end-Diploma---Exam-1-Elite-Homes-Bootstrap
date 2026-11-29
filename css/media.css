@@ -39,7 +39,7 @@
         content: "";
         position: absolute;
         opacity: .5;
-        background-image: linear-gradient(to bottom right in oklab, oklch(94.3% .029 294.588) 0%, oklch(96.9% .016 293.756) 100%);
+        background-image: linear-gradient(to bottom right in oklab, var(--color-violet-100) 0%, #f5f3ff 100%);
         width: 8rem;
         height: 8rem;
         right: 0;
@@ -50,11 +50,11 @@
     }
 
     .resource-2 .border::after {
-        background-image: linear-gradient(to bottom right in oklab, oklch(96.2% .044 156.743) 0%, oklch(98.2% .018 155.826) 100%);
+        background-image: linear-gradient(to bottom right in oklab, #dcfce7 0%, #f0fdf4 100%);
     }
 
     .resource-3 .border::after {
-        background-image: linear-gradient(to bottom right in oklab, oklch(94.6% .033 307.174) 0%, oklch(97.7% .014 308.299) 100%);
+        background-image: linear-gradient(to bottom right in oklab, #f3e8ff 0%, #faf5ff 100%);
     }
 
     .dropdown-menu.show {
