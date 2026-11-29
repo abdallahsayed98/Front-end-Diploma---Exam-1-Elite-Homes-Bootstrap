@@ -8,11 +8,17 @@
 
 /* Large devices (desktops, 992px and up) */
 @media (min-width: 992px) {
+    .hero {
+        padding-top: 5rem;
+        padding-bottom: 0;
+    }
+
     .dropdown-menu {
         width: 1200px;
         translate: -66.6% 0;
         height: auto;
     }
+    
     .sub-menu {
         background-color: #fff;
     }

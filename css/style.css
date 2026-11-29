@@ -68,6 +68,8 @@ body {
     background-image: var(--main-gradient), url(../images/hero-bg-img.png);
     background-size: cover;
     background-position: center;
+    padding-top: 10rem;
+    padding-bottom: 5rem;
 }
 
 .hero h1 {
@@ -134,7 +136,9 @@ body {
     margin-right: 0.75rem;
 }
 
-.navbar {
+.header .navbar {
+    box-shadow: 0 4px 6px -1px #0000001a, 0 2px 4px -2px #0000001a;
+    --bs-border-color: #e2e8f0;
     min-height: 5rem;
 }
 
