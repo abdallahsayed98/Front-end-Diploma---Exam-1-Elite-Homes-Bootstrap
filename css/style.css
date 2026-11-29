@@ -313,7 +313,8 @@ body {
 .featured-properties,
 .services-tabs,
 .testimonials,
-.faq {
+.faq,
+.contact-section {
     padding-top: 5rem;
     padding-bottom: 5rem;
 }
@@ -476,7 +477,8 @@ body {
 }
 
 .featured-properties h2 span,
-.services-tabs h2 span {
+.services-tabs h2 span,
+.contact-section h2 span {
     background-image: linear-gradient(
         to right in oklab,
         oklch(54.1% 0.281 293.009) 0%,
@@ -694,6 +696,76 @@ body {
 
 .faq .accordion-body {
     padding: 1.5rem 2rem;
+}
+
+.contact-section .contact .icon {
+    width: 4rem;
+    height: 4rem;
+    color: #fff;
+}
+
+.contact-section .contact h3 {
+    font-size: 1.125rem;
+}
+
+.contact-section .contact a {
+    text-decoration: none;
+}
+
+.contact-section .contact p {
+    font-size: var(--text-sm);
+}
+
+.contact-section .phone a {
+    color: #7f22fe;
+}
+
+.contact-section .email a {
+    color: #9810fa;
+}
+
+.contact-section .address p:last-child {
+    color: #e60076;
+}
+
+.contact-section .chat p:last-child {
+    color: #4f39f6;
+}
+
+.contact-section .contact:hover {
+    transform: translateY(-.25rem);
+}
+
+.contact-section .phone:hover {
+    --bs-border-color: #c4b4ff;
+}
+
+.contact-section .phone .icon {
+    background-image: linear-gradient(to bottom right in oklab, oklch(60.6% .25 292.717) 0%, oklch(54.1% .281 293.009) 100%);
+}
+
+.contact-section .email:hover {
+    --bs-border-color: #dab2ff;
+}
+
+.contact-section .email .icon {
+    background-image: linear-gradient(to bottom right in oklab, oklch(62.7% .265 303.9) 0%, oklch(55.8% .288 302.321) 100%);
+}
+
+.contact-section .address:hover {
+    --bs-border-color: #f4a8ff;
+}
+
+.contact-section .address .icon {
+    background-image: linear-gradient(to bottom right in oklab, oklch(66.7% .295 322.15) 0%, oklch(76.9% .188 70.08) 100%);
+}
+
+.contact-section .chat:hover {
+    --bs-border-color: #a3b3ff;
+}
+
+.contact-section .chat .icon {
+    background-image: linear-gradient(to bottom right in oklab, oklch(58.5% .233 277.117) 0%, oklch(51.1% .262 276.966) 100%);
 }
 
 .footer {
