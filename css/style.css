@@ -144,6 +144,7 @@ body {
 
 .navbar-brand {
     color: var(--color-secondary);
+    font-size: 1.5rem;
 }
 
 .navbar-nav {
@@ -185,6 +186,11 @@ body {
 .dropdown-menu {
     height: 400px;
     overflow: auto;
+}
+
+.dropdown-menu h3 {
+    font-size: 1.125rem;
+    font-weight: 600;
 }
 
 .dropdown-toggle::after {
@@ -437,6 +443,11 @@ body {
     height: 16rem;
     object-fit: cover;
     object-position: center;
+    transition: .3s all;
+}
+
+.featured-properties .card:hover .card-img-top {
+    scale: 1.1;
 }
 
 .featured-properties .property-badge {
