@@ -26,6 +26,10 @@ body {
     padding: 0.75rem;
 }
 
+.p-4\.5 {
+    padding: 2rem;
+}
+
 .g-2\.5 {
     --bs-gutter-x: 0.75rem;
     --bs-gutter-y: 0.75rem;
@@ -41,7 +45,7 @@ body {
 }
 
 .mb-2\.5 {
-    margin-bottom: .75rem;
+    margin-bottom: 0.75rem;
 }
 
 .mb-4\.5 {
@@ -308,6 +312,7 @@ body {
 
 .featured-properties,
 .services-tabs,
+.testimonials,
 .faq {
     padding-top: 5rem;
     padding-bottom: 5rem;
@@ -332,6 +337,7 @@ body {
 
 .section-heading .title {
     color: #7008e7;
+    font-weight: 700;
 }
 
 .section-heading h2 span {
@@ -381,7 +387,9 @@ body {
 
 .featured-properties .card {
     --bs-border-radius: 1rem;
-    box-shadow: 0 10px 15px -3px #0000001a,0 4px 6px -4px #0000001a;
+    box-shadow:
+        0 10px 15px -3px #0000001a,
+        0 4px 6px -4px #0000001a;
     color: #4a5565;
 }
 
@@ -405,13 +413,13 @@ body {
 
 .featured-properties .card .btn {
     --bs-btn-padding-x: 1rem;
-    --bs-btn-padding-y: .5rem;
+    --bs-btn-padding-y: 0.5rem;
     --bs-btn-font-size: var(--text-sm);
     --bs-btn-font-weight: 500;
     --bs-btn-line-height: 1.5;
     --bs-btn-color: var(--color-primary-2);
     --bs-btn-bg: #ede9fe;
-    --bs-btn-border-radius: .5rem;
+    --bs-btn-border-radius: 0.5rem;
     --bs-btn-hover-bg: #ddd6ff;
     --bs-btn-hover-color: var(--color-primary-2);
 }
@@ -423,7 +431,7 @@ body {
 }
 
 .featured-properties .property-badge {
-    padding: .25rem .75rem;
+    padding: 0.25rem 0.75rem;
     font-size: var(--text-sm);
     background-color: var(--color-primary-2);
     top: 1rem;
@@ -443,7 +451,7 @@ body {
 }
 
 .featured-properties .photos {
-    padding: .25rem .75rem;
+    padding: 0.25rem 0.75rem;
     font-size: var(--text-sm);
     background-color: #000000b3;
     bottom: 1rem;
@@ -451,7 +459,7 @@ body {
 }
 
 .featured-properties .love {
-    padding: .5rem;
+    padding: 0.5rem;
     font-size: var(--text-sm);
     background-color: #ffffffe6;
     top: 1rem;
@@ -459,7 +467,7 @@ body {
 }
 
 .featured-properties .love:hover {
-    color: #FB2C36;
+    color: #fb2c36;
 }
 
 .featured-properties .owner img {
@@ -485,7 +493,8 @@ body {
 }
 
 .services-tabs .nav-tabs .nav-link.active {
-    --bs-nav-tabs-link-active-border-color: transparent transparent var(--color-primary-2) transparent;
+    --bs-nav-tabs-link-active-border-color: transparent transparent var(--color-primary-2)
+        transparent;
     color: #7f22fe;
     background-color: #f5f3ff;
     border-radius: 0;
@@ -496,7 +505,9 @@ body {
 }
 
 .services-tabs .service-badge {
-    box-shadow: 0 10px 15px -3px #0000001a,0 4px 6px -4px #0000001a;
+    box-shadow:
+        0 10px 15px -3px #0000001a,
+        0 4px 6px -4px #0000001a;
     bottom: -1.5rem;
     left: -1.5rem;
 }
@@ -564,6 +575,91 @@ body {
     color: #fff;
     background-color: var(--tab-color-hover);
 }
+
+.testimonials {
+    background-image: linear-gradient(
+        to right in oklab,
+        oklch(38% 0.189 293.745) 0%,
+        oklch(38.1% 0.176 304.987) 100%
+    );
+}
+
+.testimonials .section-heading p {
+    color: #ddd6ff;
+}
+
+.testimonials .section-heading .title::before {
+    background-image: linear-gradient(to left in oklab, transparent 0%, #ed6bff 50%, #fe9a00 100%);
+}
+
+.testimonials .section-heading .title::after {
+    background-image: linear-gradient(to right in oklab, transparent 0%, #ffb900 50%, #fe9a00 100%);
+}
+
+.testimonials blockquote {
+    color: #364153;
+    font-size: 1.25rem;
+}
+
+.testimonials h4 {
+    color: #101828;
+    font-size: 1.125rem;
+}
+
+.testimonials .carousel-item img {
+    width: 4rem;
+    height: 4rem;
+}
+
+.testimonials .carousel-item .role {
+    color: #4a5565;
+}
+
+.testimonials .carousel-item .info {
+    color: #6a7282;
+    font-size: var(--text-sm);
+}
+
+.testimonials .carousel-indicators {
+    bottom: -4rem;
+    margin-bottom: 0;
+}
+
+.testimonials .carousel .carousel-control-prev,
+.testimonials .carousel .carousel-control-next {
+    background-color: #ffffff33;
+    width: 3rem;
+    height: 3rem;
+    z-index: 5;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 1;
+}
+
+.testimonials .carousel .carousel-item {
+    transition: transform .5s ease-in-out;
+}
+
+.testimonials .carousel .carousel-control-prev {
+    transform: translateX(-5rem);
+}
+
+.testimonials .carousel .carousel-control-next {
+    transform: translateX(5rem);
+}
+
+.testimonials .carousel .carousel-control-prev:hover,
+.testimonials .carousel .carousel-control-next:hover {
+    background-color: #ffffff4d;
+}
+
+.testimonials .carousel-indicators button {
+    bottom: -4rem;
+    margin-bottom: 0;
+    width: .75rem;
+    height: .75rem;
+}
+
 
 .faq h2 span {
     background-image: linear-gradient(
